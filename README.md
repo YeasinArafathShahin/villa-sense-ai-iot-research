@@ -32,7 +32,7 @@ The refined research document is available in this repository:
 
 **Researcher:** Yeasin Arafath
 
-**Academic affiliation stated in the research document:** Computer Technology, Harbin Institute of Technology, Shenzhen, China.
+**Academic affiliation stated in the research document:** Bandarban University, Bandarban, Bangladesh.
 
 The document presents the system architecture, problem formulation, proposed technical components, mathematical models, research hypotheses, and an experimental evaluation strategy.
 
