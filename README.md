@@ -3,7 +3,7 @@
 **Research-oriented extension of the undergraduate thesis project, Villa Sense: IoT-based Smart Villa Management System.**
 
 <p align="center">
-  <img src="assets/project-qr.png" alt="Villa Sense project QR code" width="180">
+  <img width="252" height="256" alt="Smart Villa project preview QR code" src="https://github.com/user-attachments/assets/87078a3d-9d8f-49e1-b7b9-c2ef4a0bdcb3" />
 </p>
 
 <p align="center">
